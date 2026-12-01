@@ -257,3 +257,6 @@
   .language-switch { padding-inline: .35rem; }
   .english-portfolio .compact-portrait { display: none; }
 }
+
+.language-switch { text-align: center; white-space: nowrap; }
+.language-switch-hint { display: block; font-size: .65rem; line-height: 1.2; }
