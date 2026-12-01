@@ -236,3 +236,24 @@
 @media (prefers-reduced-motion: reduce) {
   .work-link-preview, .work-link-preview.is-visible { transform: none; transition: none; }
 }
+
+.language-switch {
+  flex-shrink: 0;
+  padding: .35rem .65rem;
+  border: 1px solid var(--line);
+  font-size: .75rem;
+  font-weight: 700;
+}
+
+.english-portfolio .hero-panel h1 { font-size: clamp(2rem, 4.4vw, 4.2rem); }
+.english-evidence { margin-top: .6rem; }
+.english-evidence summary { cursor: pointer; font-weight: 700; }
+.english-evidence div { display: flex; flex-wrap: wrap; gap: .45rem .8rem; padding-top: .3rem; }
+.english-evidence a { text-decoration: underline; }
+
+@media (max-width: 760px) {
+  .compact .site-header:has(.language-switch) { gap: 8px; }
+  .compact .site-header:has(.language-switch) nav { gap: 8px; }
+  .language-switch { padding-inline: .35rem; }
+  .english-portfolio .compact-portrait { display: none; }
+}
